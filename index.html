@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self' https://clients.eyetoad.com; form-action 'self' https://clients.eyetoad.com; base-uri 'self'; object-src 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Denver Fence Permit Checker: Height, Rules, Materials</title>
+<meta name="description" content="Free checker for Denver-area fences: permit, height limit, corner lot, pool and 811 rules with city links, plus a materials count.">
+<link rel="canonical" href="https://fenceinstallationdenver.com/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/site.css">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Fence Installation Denver">
+<meta property="og:title" content="Denver fence permit and planning checker">
+<meta property="og:description" content="Permit, height limit, corner lot, pool and 811 rules for Denver-area cities, with links to the city's own pages.">
+<meta property="og:url" content="https://fenceinstallationdenver.com/">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"Organization","@id":"https://fenceinstallationdenver.com/#org","name":"Eye To Ad Media","legalName":"Search Converts LLC","email":"info@eyetoad.com","url":"https://fenceinstallationdenver.com/how-it-works/"},
+{"@type":"WebApplication","@id":"https://fenceinstallationdenver.com/#app","name":"Denver fence permit and planning checker","url":"https://fenceinstallationdenver.com/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@id":"https://fenceinstallationdenver.com/#org"}},
+{"@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"Do I need a permit for a fence in the Denver area?","acceptedAnswer":{"@type":"Answer","text":"It depends on the city and the height. Pick your city in the checker to see its rule and a link to the city page."}},
+{"@type":"Question","name":"How early do I contact Colorado 811?","acceptedAnswer":{"@type":"Answer","text":"At least three business days before you dig. It is free. It does not mark privately owned lines."}},
+{"@type":"Question","name":"Are you a fence company?","acceptedAnswer":{"@type":"Answer","text":"No. This is an independent guide and request service run by Eye To Ad Media. We do not build or install fences."}},
+{"@type":"Question","name":"Why are there no prices?","acceptedAnswer":{"@type":"Answer","text":"We did not find a current price source we could stand behind, so we show material quantities only."}}
+]}
+]}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar">
+  <div class="wrap">
+    <a class="logo" href="/"><img src="/favicon.svg" width="30" height="30" alt="">Fence Installation Denver</a>
+    <nav aria-label="Main"><a href="/how-it-works/">How it works and sources</a></nav>
+  </div>
+</header>
+
+<main id="main">
+<div class="hero">
+  <div class="wrap">
+    <h1>Denver fence permit and planning checker</h1>
+    <p class="lead">Check the permit and height rules for your city, then count your posts and concrete. No name or phone needed.</p>
+  </div>
+</div>
+
+<div class="wrap">
+  <noscript><p class="notice">The checker needs JavaScript. You can still read each city's rules from the links on <a href="/how-it-works/">How it works and sources</a>.</p></noscript>
+
+  <form id="checker" class="panel noprint" novalidate>
+    <div class="grid">
+      <div class="full"><label for="city">City or county</label>
+        <select id="city" name="city" required>
+          <option value="">Choose your city</option>
+          <option value="denver">Denver (City and County)</option>
+          <option value="arvada">Arvada</option>
+          <option value="aurora">Aurora</option>
+          <option value="centennial">Centennial</option>
+          <option value="englewood">Englewood</option>
+          <option value="lakewood">Lakewood</option>
+          <option value="littleton">Littleton</option>
+          <option value="thornton">Thornton</option>
+          <option value="westminster">Westminster</option>
+        </select>
+        <p class="hint">Your mailing city can differ from the city that rules your lot. Unincorporated county land is not covered here.</p>
+      </div>
+      <div><label for="yard">Where is the fence?</label>
+        <select id="yard" name="yard"><option value="rear">Back yard</option><option value="side">Side yard</option><option value="front">Front yard</option></select>
+      </div>
+      <div><label for="corner">Corner lot?</label>
+        <select id="corner" name="corner"><option value="no">No</option><option value="yes">Yes</option></select>
+      </div>
+      <div><label for="height">Fence height</label>
+        <select id="height" name="height">
+          <option value="36">3 feet</option><option value="42">42 inches (3.5 feet)</option><option value="48">4 feet</option><option value="60">5 feet</option><option value="72" selected>6 feet</option><option value="84">7 feet</option><option value="96">8 feet</option><option value="108">Over 8 feet</option>
+        </select>
+      </div>
+      <div><label for="material">Material</label>
+        <select id="material" name="material"><option value="wood">Wood</option><option value="vinyl">Vinyl</option><option value="chain">Chain link</option><option value="metal">Metal (steel or aluminum)</option><option value="composite">Composite</option></select>
+      </div>
+      <div><label for="style">Style</label>
+        <select id="style" name="design"><option value="solid">Solid (privacy)</option><option value="open">Open (at least half see-through)</option></select>
+      </div>
+      <div><label for="length">Length in feet</label>
+        <input id="length" name="feet" type="number" inputmode="numeric" min="4" max="5000" placeholder="Example: 120" required>
+      </div>
+      <div><label for="gates">Number of gates</label>
+        <input id="gates" name="gates" type="number" inputmode="numeric" min="0" max="20" value="1">
+      </div>
+      <div><label for="hoa">Is there an HOA?</label>
+        <select id="hoa" name="hoa"><option value="no">No</option><option value="yes">Yes</option></select>
+      </div>
+      <div><label for="pool">Is the fence near a pool?</label>
+        <select id="pool" name="pool"><option value="no">No</option><option value="yes">Yes</option></select>
+      </div>
+    </div>
+    <p id="tool-error" class="error" role="alert"></p>
+    <button type="submit" class="cta">Check my fence</button>
+  </form>
+
+  <section id="results" hidden aria-labelledby="results-title">
+    <h2 id="results-title" tabindex="-1">Your fence check</h2>
+    <p id="headline" class="headline" aria-live="polite"></p>
+    <div id="cards" class="cards"></div>
+    <p id="confirm" class="notice"></p>
+
+    <h3>Materials estimate</h3>
+    <div id="estimate" aria-live="polite"></div>
+    <details id="assumptions" class="assume">
+      <summary>Change the spacing and size assumptions</summary>
+      <p class="small">These are planning starting points, not code and not a product spec. Cities and fence makers can require other spacing and depth.</p>
+      <div class="grid">
+        <div><label for="a-spacing">Post spacing (feet)</label><input id="a-spacing" data-assume="spacing" type="number" min="3" max="12" step="0.5"></div>
+        <div><label for="a-dia">Hole width (inches)</label><input id="a-dia" data-assume="holeDia" type="number" min="6" max="24"></div>
+        <div><label for="a-depth">Hole depth (inches)</label><input id="a-depth" data-assume="holeDepth" type="number" min="12" max="60"></div>
+        <div><label for="a-yield">Cubic feet per bag (read your bag)</label><input id="a-yield" data-assume="bagYield" type="number" min="0.2" max="1.5" step="0.05"></div>
+        <div><label for="a-gate">Gate width (feet)</label><input id="a-gate" data-assume="gateWidth" type="number" min="2" max="16" step="0.5"></div>
+        <div><label for="a-pw">Picket width (inches)</label><input id="a-pw" data-assume="picketWidth" type="number" min="1" max="12" step="0.25"></div>
+        <div><label for="a-pg">Gap between pickets (inches)</label><input id="a-pg" data-assume="picketGap" type="number" min="0" max="12" step="0.25"></div>
+        <div><label for="a-extra">Extra posts for corners and ends</label><input id="a-extra" data-assume="extraPosts" type="number" min="0" max="100"></div>
+        <div><label for="a-waste">Waste allowance (percent)</label><input id="a-waste" data-assume="waste" type="number" min="0" max="25"></div>
+      </div>
+      <p class="small">Concrete bags count each hole as a full cylinder, without subtracting the post.</p>
+    </details>
+    <p class="small">No prices are shown. We did not find a current price source we could stand behind.</p>
+
+    <h3>Questions to ask a fence company</h3>
+    <ul id="questions" class="checklist"></ul>
+    <button type="button" id="print" class="btn2 noprint">Print this page</button>
+  </section>
+
+  <section id="request" class="panel noprint" hidden aria-labelledby="request-title">
+    <h2 id="request-title">Want a fence company to contact you?</h2>
+    <p>We pass your request to a Denver-area fence company. If none is available yet, we will email you back ourselves. Your answers above go with it.</p>
+    <form id="lead" action="https://clients.eyetoad.com/lead/send.php" method="post" novalidate>
+      <div class="hp" aria-hidden="true"><label for="hp">Leave this empty</label><input id="hp" type="text" name="_honey" tabindex="-1" autocomplete="off"></div>
+      <div id="tool-fields"></div>
+      <div class="grid">
+        <div><label for="name">Your name <span class="req">(required)</span></label><input id="name" name="name" type="text" autocomplete="name" maxlength="80" required></div>
+        <div><label for="email">Email <span class="req">(required)</span></label><input id="email" name="email" type="email" autocomplete="email" maxlength="120" required></div>
+        <div><label for="phone">Phone (optional)</label><input id="phone" name="phone" type="tel" autocomplete="tel" maxlength="25"></div>
+        <div><label for="zip">ZIP code <span class="req">(required)</span></label><input id="zip" name="zip" type="text" inputmode="numeric" autocomplete="postal-code" pattern="[0-9]{5}" maxlength="5" required></div>
+        <div class="full"><label for="when">When do you want it built?</label>
+          <select id="when" name="timeline"><option value="">No answer</option><option>As soon as possible</option><option>In 1 to 3 months</option><option>More than 3 months out</option><option>Just planning</option></select></div>
+        <div class="full"><label for="notes">Anything else? (optional)</label><textarea id="notes" name="notes" rows="3" maxlength="1000"></textarea></div>
+      </div>
+      <div class="consent">
+        <input id="consent" name="consent" type="checkbox" value="yes" required>
+        <label for="consent" id="consent-text">I agree that Eye To Ad Media may share this request with a Denver-area fence company, and that either may contact me about it by email, phone or text using the details I gave. This is not a condition of any purchase. I can ask to stop at any time. (required)</label>
+      </div>
+      <p class="small">See the <a href="/privacy/">privacy page</a>.</p>
+      <button type="submit" class="cta">Send my request</button>
+      <p id="lead-msg" class="form-msg" role="status" aria-live="polite"></p>
+    </form>
+    <div id="lead-done" class="done" hidden tabindex="-1">
+      <h3>Your request is in.</h3>
+      <p>We will pass it to a Denver-area fence company, or email you back ourselves if none is available yet.</p>
+    </div>
+  </section>
+
+  <section class="faq" aria-labelledby="faq-title">
+    <h2 id="faq-title">Common questions</h2>
+    <details><summary>Do I need a permit for a fence in the Denver area?</summary><p>It depends on the city and the height. Pick your city in the checker to see its rule and a link to the city page.</p></details>
+    <details><summary>How early do I contact Colorado 811?</summary><p>At least three business days before you dig. It is free. It does not mark privately owned lines. See <a href="https://colorado811.org/" rel="noopener nofollow">colorado811.org</a> (checked December 2026).</p></details>
+    <details><summary>Are you a fence company?</summary><p>No. This is an independent guide and request service run by Eye To Ad Media. We do not build or install fences.</p></details>
+    <details><summary>Why are there no prices?</summary><p>We did not find a current price source we could stand behind, so we show material quantities only.</p></details>
+  </section>
+
+  <section class="panel noprint" aria-labelledby="co-title">
+    <h2 id="co-title">For fence companies</h2>
+    <p>Do you install fences around Denver and want to receive these requests? Email <a href="mailto:info@eyetoad.com?subject=Fence%20company%20interested%20in%20requests">info@eyetoad.com</a> with your company name, the cities you serve and a phone number.</p>
+  </section>
+</div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p><strong>Fence Installation Denver</strong> is an independent guide and lead service run by Eye To Ad Media (a DBA of Search Converts LLC), Denver. It is not a fence company and does not install fences. We pass your request to a Denver-area fence company.</p>
+    <p>City rules summarized here were checked December 2026. This is a plain-language guide, not legal advice. We are not part of any city or of Colorado 811.</p>
+    <p><a href="/how-it-works/">How it works and sources</a> · <a href="/privacy/">Privacy</a> · <a href="mailto:info@eyetoad.com">info@eyetoad.com</a> · © 2026</p>
+  </div>
+</footer>
+<script src="/assets/rules.js" defer></script>
+<script src="/assets/calc.js" defer></script>
+<script src="/assets/app.js" defer></script>
+<script src="/assets/lead.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,10 @@
+# Fence Installation Denver
+
+> A free fence permit and planning checker for Denver and nearby cities. Independent guide and lead service run by Eye To Ad Media (a DBA of Search Converts LLC), Denver. Not a fence company.
+
+Cities covered: Denver, Arvada, Aurora, Centennial, Englewood, Lakewood, Littleton, Thornton, Westminster. Rules were read from city pages and code and checked December 2026. Confirm with the city before building.
+
+## Pages
+- [Fence checker](https://fenceinstallationdenver.com/): permit, height, corner lot, pool and 811 rules, plus a materials count
+- [How it works and sources](https://fenceinstallationdenver.com/how-it-works/): every city source link
+- [Privacy](https://fenceinstallationdenver.com/privacy/): what the request form collects
